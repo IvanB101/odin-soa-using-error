@@ -18,6 +18,8 @@ main :: proc() {
 	data := Data{}
 
     for &outer in data.arr[:] {
-        fmt.println(outer.inner.value)
+        fmt.println(outer.value)
+        // NOTE: this version works fine
+        // fmt.println(outer.inner.value)
     }
 }
